@@ -3,5 +3,5 @@
 - [[Week 1]]
 
 ## By Topic
-- [[Passive Reconnaissance]
+- [[Passive Reconnaissance]]
 
