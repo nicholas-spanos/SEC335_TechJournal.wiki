@@ -1,4 +1,4 @@
-- Covered [Passive Reconnaissance]
+- Covered [[Passive Reconnaissance]]
 
 - Installed and set up [Chrome Remote Desktop](remotedesktop.google.com) on Kali01
 
