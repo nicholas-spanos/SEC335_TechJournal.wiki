@@ -10,7 +10,7 @@ Useful flags:
 
 ## nmap
 
-_Run privileged for every scan, changes discovery_
+_Run privileged for every scan, changes functionality_
 
 Useful flags:
 
