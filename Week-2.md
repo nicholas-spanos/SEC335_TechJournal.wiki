@@ -12,6 +12,8 @@
 
 ## Ping sweep:
 
+_fping or ping_
+
 ### Pros:
 - Simple, nice first pass
 
