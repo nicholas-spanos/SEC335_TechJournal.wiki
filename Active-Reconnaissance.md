@@ -16,5 +16,5 @@ Useful flags:
 
 - -sn: skips port scanning, becomes a SYN scan over TCP for host discovery 
 - -T0-T5: use T0-T3 for slower and quieter, T4-T5 for very loud but much faster
- - Use T0-T3 for class
+  -  Use T0-T3 for class
 - oG: greppable output, helps with formatting output into txt files
