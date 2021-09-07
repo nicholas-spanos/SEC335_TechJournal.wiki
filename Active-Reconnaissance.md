@@ -8,6 +8,10 @@ Useful flags:
 - -a: filters by living hosts
 - -q: quiets error messages
 
+One-liner used to discover living hosts in target range:
+```fping -g 10.0.5.2-50 -a -q >> /home/<user>/Desktop/sweep.txt```
+- >> appends the output 
+
 ## nmap
 
 _Run privileged for every scan, changes functionality_
