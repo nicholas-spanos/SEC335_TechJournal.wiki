@@ -1,6 +1,6 @@
 # Host Discovery
 
-##fping
+## fping
 
 Useful flags:
 
@@ -8,7 +8,7 @@ Useful flags:
 - -a: filters by living hosts
 - -q: quiets error messages
 
-##nmap
+## nmap
 
 Run privileged for every scan, changes discovery
 
