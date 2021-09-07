@@ -1,1 +1,4 @@
 - Worked with [Active Reconnaissance Host Discovery](https://github.com/nicholas-spanos/SEC335_TechJournal/wiki/Active-Reconnaissance#host-discovery)
+- Used [[Bash Scripting]] to automate ping scans
+ - Used fping to simplify this process
+- Used nmap to perform host discovery
