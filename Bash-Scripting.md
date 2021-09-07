@@ -1,0 +1,2 @@
+- File ends in .sh
+- Open the txt file with "#!/bin/bash"
