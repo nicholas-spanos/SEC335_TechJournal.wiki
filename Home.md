@@ -10,3 +10,5 @@
 - [[Active Reconnaissance]]
 
 - [[Enable Remote Desktop on Windows 10]]
+
+- [[Change Power Mode from CLI on Windows 10]]
