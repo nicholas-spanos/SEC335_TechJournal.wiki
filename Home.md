@@ -9,3 +9,4 @@
 
 - [[Active Reconnaissance]]
 
+- [[Enable Remote Desktop on Windows 10]]
