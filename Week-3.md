@@ -4,4 +4,4 @@
 
 - [Used Nmap](https://github.com/nicholas-spanos/SEC335_TechJournal/wiki/Nmap-Techniques-and-Flags) for further scanning from previous weeks.
 
-- [Created a port scanner[(https://github.com/nicholas-spanos/SEC335_TechJournal/blob/main/portscanner.sh) using bash.
+- [Created a port scanner](https://github.com/nicholas-spanos/SEC335_TechJournal/blob/main/portscanner.sh) using bash.
