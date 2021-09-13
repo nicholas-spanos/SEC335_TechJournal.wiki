@@ -1,14 +1,14 @@
-##Flags
+# Flags
 
-#-p
+## -p
 
 - Select port/port range
 
-#-sV
+## -sV
 
 - Shows services and their versions
 
-#-A
+## -A
 
 - Shows much more information about the host(s)
 
