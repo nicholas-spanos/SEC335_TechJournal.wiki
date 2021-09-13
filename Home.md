@@ -4,6 +4,8 @@
 
 - [[Week 2]]
 
+- [[Week 3]]
+
 ## By Topic
 - [[Passive Reconnaissance]]
 
@@ -12,3 +14,5 @@
 - [[Enable Remote Desktop on Windows 10]]
 
 - [[Change Power Mode from CLI on Windows 10]]
+
+- [[Nmap Techniques and Flags]]
