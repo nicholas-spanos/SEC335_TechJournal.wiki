@@ -30,7 +30,7 @@ dig command sample:
 
 ```dig axfr @nsztm2.digi.ninja zonetransfer.me >> zt.txt```
 
-```cat zt.txt | grep -E "([0-9]{1,3}[\.]){3}[0-9]{1,3}" | awk {'print $1","$5'} | grep -v ";"
+```cat zt.txt | grep -E "([0-9]{1,3}[\.]){3}[0-9]{1,3}" | awk {'print $1","$5'} | grep -v ";"```
 
 
 # See also
