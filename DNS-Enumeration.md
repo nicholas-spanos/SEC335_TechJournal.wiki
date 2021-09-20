@@ -32,3 +32,9 @@ dig command sample:
 
 ```cat zt.txt | grep -E "([0-9]{1,3}[\.]){3}[0-9]{1,3}" | awk {'print $1","$5'} | grep -v ";"
 
+
+# See also
+
+- [dns resolver](https://github.com/nicholas-spanos/SEC335_TechJournal/blob/main/dns-resolver.sh)
+
+- [updated port scanner](https://github.com/nicholas-spanos/SEC335_TechJournal/blob/main/2portscanner.sh)
