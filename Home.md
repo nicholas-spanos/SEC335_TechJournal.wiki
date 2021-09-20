@@ -6,6 +6,8 @@
 
 - [[Week 3]]
 
+- [[Week 4]]
+
 ## By Topic
 - [[Passive Reconnaissance]]
 
@@ -16,3 +18,5 @@
 - [[Change Power Mode from CLI on Windows 10]]
 
 - [[Nmap Techniques and Flags]]
+
+- [[DNS Enumeration]]
