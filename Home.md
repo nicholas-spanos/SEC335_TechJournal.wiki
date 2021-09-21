@@ -8,6 +8,8 @@
 
 - [[Week 4]]
 
+- [[Week 5]]
+
 ## By Topic
 - [[Passive Reconnaissance]]
 
@@ -20,3 +22,15 @@
 - [[Nmap Techniques and Flags]]
 
 - [[DNS Enumeration]]
+
+- [[Determining Versions of Services]]
+
+- [[Parsing Nmap Results with Nmaptocsv]]
+
+- [[Invoking Remote Code Execution]]
+
+- [[Generating Password List and Brute Forcing SSH with Hydra]]
+
+- [[Transferring Files with Python and Wget]]
+
+- [[Compiling and Running a Privilege Escalation Exploit]]
