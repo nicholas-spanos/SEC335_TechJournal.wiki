@@ -44,3 +44,18 @@ Notable flags:
 -a: create an acronym from entered words
 
 ## Hydra
+
+Network logon cracking tool for different services.
+
+` sudo hydra -l <username> -P <password file> <IP> -t 4 <protocol (ssh)> `
+
+-l: login file/name
+-p: password file/name
+-t: number of tasks of connections
+
+### Issues:
+
+- I had struggled to understand how depth was used with cewl initially, but I tested it by catting the file I created with varying depths, and seeing some of the words differ from whether they could be found on the page or not.
+
+- Using the hints provided in the labs, I was able to be specific about the passwords I generated to save time when attempting to crack the logins.
+
