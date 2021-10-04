@@ -34,3 +34,5 @@
 - [[Transferring Files with Python and Wget]]
 
 - [[Compiling and Running a Privilege Escalation Exploit]]
+
+- [[Password Guessing and Cracking]]
