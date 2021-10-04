@@ -53,7 +53,7 @@ Network logon cracking tool for different services.
 -p: password file/name
 -t: number of tasks of connections
 
-### Issues:
+# Issues:
 
 - I had struggled to understand how depth was used with cewl initially, but I tested it by catting the file I created with varying depths, and seeing some of the words differ from whether they could be found on the page or not.
 
