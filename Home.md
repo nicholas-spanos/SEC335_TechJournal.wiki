@@ -10,6 +10,8 @@
 
 - [[Week 5]]
 
+- [[Week 6]]
+
 ## By Topic
 - [[Passive Reconnaissance]]
 
