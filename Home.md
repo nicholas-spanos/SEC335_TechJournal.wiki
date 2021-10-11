@@ -1,6 +1,6 @@
 # Nick's Tech Journal
 ## Cracked Passwords
-- [[6.1]]
+- [[6.1 -- Last updated 10/11/2021]]
 
 ## Weekly Entries
 - [[Week 1]]
