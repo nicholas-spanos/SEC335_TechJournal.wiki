@@ -50,3 +50,10 @@ Hashcat is another cracking tool, and the syntax is below:
 -a: attack mode
 
 -o: outfile for recovered hash
+
+
+## Reflection on Lab:
+
+It took me a little while to get used to running John. I had an issue where I ran rockyou, but I did `--wordlist <wordlist>` instead of `--wordlist=<wordlist>` and it would still run, but obviously not show any results since it didn't pass rockyou as the wordlist against the unshadow file. 
+
+This lab demonstrated the efficacy of complex passwords over simple words with a few numbers. It is much more difficult to find a wordlist with "ak!<35>D=-01p" than "IL0v3D0g5!". 
