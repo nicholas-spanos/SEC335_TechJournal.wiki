@@ -41,3 +41,5 @@
 - [[Compiling and Running a Privilege Escalation Exploit]]
 
 - [[Password Guessing and Cracking]]
+
+- [[Password Cracking II]]
