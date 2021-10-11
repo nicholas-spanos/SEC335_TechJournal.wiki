@@ -1,4 +1,7 @@
 # Nick's Tech Journal
+## Cracked Passwords
+- [[6.1]]
+
 ## Weekly Entries
 - [[Week 1]]
 
