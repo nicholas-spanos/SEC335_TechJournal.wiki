@@ -43,3 +43,5 @@
 - [[Password Guessing and Cracking]]
 
 - [[Password Cracking II]]
+
+- [[Exploiting Pippin]]
