@@ -47,3 +47,5 @@
 - [[Exploiting Pippin]]
 
 - [[Weevely Usage]]
+
+- [[Reverse Shells]]
