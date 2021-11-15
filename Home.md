@@ -51,3 +51,5 @@
 - [[Reverse Shells]]
 
 - [[Exploiting Gloin]]
+
+- [[Linux Permissions Vulnerabilities]]
