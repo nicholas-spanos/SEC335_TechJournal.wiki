@@ -1,4 +1,4 @@
-##View File Permissions
+## View File Permissions
 
 `ls -l`
 
@@ -10,7 +10,7 @@ SUID can be seen with an "s" in permissions, such as:
 
 -rwsr-xr-x-
 
-###To find SUID enabled files
+### To find SUID enabled files
 
 `find / -perm /4000 2>/dev/null`
 
@@ -19,7 +19,7 @@ SUID can be seen with an "s" in permissions, such as:
 
 Files that can be written to by anyone. 
 
-###To find world-writeable files
+### To find world-writeable files
 
 `find / -perm -o+w -type f 2>/dev/null`
 
